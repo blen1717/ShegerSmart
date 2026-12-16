@@ -85,6 +85,17 @@ For each candidate time, the model predicts the expected journey duration. The s
 
 ![ShegerSmart Application Interface](images/application_interface.png)
 
+## Model Visualizations
+
+### Actual vs. Predicted Travel Time
+![Actual vs Predicted](images/actual_vs_predicted.png)
+
+### Feature Importance
+![Feature Importance](images/feature_importance.png)
+
+### Departure-Time Recommendation
+![Departure Time](images/departure_time_prediction.png)
+
 ## 8. Project Structure
 
 ```text
