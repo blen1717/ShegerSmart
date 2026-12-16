@@ -106,11 +106,11 @@ def load_model():
 def load_data():
 
     locations = pd.read_csv(
-        "location_mapping.csv"
+        "data/location_mapping.csv"
     )
 
     route_mileage = pd.read_csv(
-        "route_mileage.csv"
+        "data/route_mileage.csv"
     )
 
     return locations, route_mileage
