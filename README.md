@@ -173,3 +173,6 @@ GitHub: [@blen1717](https://github.com/blen1717)
 ---
 
 *ShegerSmart — Making public transport journey planning smarter through data and machine learning.*
+## Application Interface
+
+![ShegerSmart Application Interface](images/application_interface.png)
