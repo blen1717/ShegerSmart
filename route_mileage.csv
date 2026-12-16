@@ -1,0 +1,132 @@
+Start,Destination,Mileage
+Arabsa,Arabsa,0.36
+Arabsa,Cabana,32.0
+Arabsa,Giorgis,22.0
+Arabsa,Jemo,26.0
+Arabsa,Kirkos,16.27
+Arabsa,Legahar,56.0
+Arabsa,Megenagna,14.75
+Arabsa,Saris,24.0
+Arabsa,Yeka,10.66
+Cabana,Arabsa,32.0
+Cabana,Cabana,0.25
+Cabana,Giorgis,20.0
+Cabana,Irtu Bota,14.37
+Cabana,Jemo,13.3
+Cabana,Kirkos,18.535
+Cabana,Legahar,16.66
+Cabana,Megenagna,18.03
+Cabana,Repi,15.73
+Cabana,Saris,6.05
+Cabana,Saris Abo,5.39
+Cabana,Yeka,30.0
+Giorgis,Arabsa,23.0
+Giorgis,Cabana,19.27
+Giorgis,Giorgis,1.36
+Giorgis,Irtu Bota,15.425
+Giorgis,Jemo,12.32
+Giorgis,Kirkos,7.84
+Giorgis,Legahar,5.235
+Giorgis,Megenagna,8.59
+Giorgis,Repi,10.68
+Giorgis,Saris,13.5
+Giorgis,Saris Abo,13.22
+Giorgis,Yeka,19.88
+Irtu Bota,Cabana,14.49
+Irtu Bota,Giorgis,13.83
+Irtu Bota,Irtu Bota,0.74
+Irtu Bota,Jemo,4.615
+Irtu Bota,Kirkos,12.39
+Irtu Bota,Legahar,12.33
+Irtu Bota,Megenagna,18.61
+Irtu Bota,Repi,0.54
+Irtu Bota,Saris,9.705
+Irtu Bota,Saris Abo,11.56
+Jemo,Arabsa,42.5
+Jemo,Cabana,13.44
+Jemo,Giorgis,12.21
+Jemo,Irtu Bota,4.09
+Jemo,Jemo,0.96
+Jemo,Kirkos,8.65
+Jemo,Legahar,8.58
+Jemo,Megenagna,22.0
+Jemo,Repi,4.98
+Jemo,Saris,8.68
+Jemo,Saris Abo,10.36
+Kirkos,Arabsa,24.0
+Kirkos,Cabana,26.0
+Kirkos,Giorgis,7.67
+Kirkos,Irtu Bota,12.15
+Kirkos,Jemo,8.875
+Kirkos,Kirkos,0.53
+Kirkos,Legahar,1.44
+Kirkos,Megenagna,9.63
+Kirkos,Repi,12.53
+Kirkos,Saris,10.870000000000001
+Kirkos,Saris Abo,11.335
+Kirkos,Yeka,17.325000000000003
+Legahar,Arabsa,54.0
+Legahar,Cabana,21.0
+Legahar,Giorgis,6.04
+Legahar,Irtu Bota,12.05
+Legahar,Jemo,8.46
+Legahar,Kirkos,1.33
+Legahar,Legahar,1.26
+Legahar,Megenagna,10.82
+Legahar,Repi,12.41
+Legahar,Saris,8.29
+Legahar,Saris Abo,14.87
+Legahar,Yeka,24.0
+Megenagna,Arabsa,17.13
+Megenagna,Cabana,16.8
+Megenagna,Giorgis,8.99
+Megenagna,Jemo,16.52
+Megenagna,Kirkos,9.65
+Megenagna,Legahar,10.23
+Megenagna,Megenagna,1.14
+Megenagna,Repi,20.365000000000002
+Megenagna,Saris,12.13
+Megenagna,Saris Abo,11.59
+Megenagna,Yeka,11.99
+Repi,Cabana,15.495000000000001
+Repi,Giorgis,9.45
+Repi,Irtu Bota,0.19
+Repi,Jemo,5.05
+Repi,Kirkos,12.46
+Repi,Legahar,12.42
+Repi,Megenagna,13.94
+Repi,Repi,2.665
+Repi,Saris,9.02
+Repi,Saris Abo,13.22
+Saris,Arabsa,34.0
+Saris,Cabana,6.275
+Saris,Giorgis,10.93
+Saris,Irtu Bota,7.89
+Saris,Jemo,9.79
+Saris,Kirkos,7.39
+Saris,Legahar,5.36
+Saris,Megenagna,11.925
+Saris,Repi,13.08
+Saris,Saris,0.89
+Saris,Saris Abo,2.08
+Saris,Yeka,17.59
+Saris Abo,Arabsa,20.0
+Saris Abo,Cabana,3.455
+Saris Abo,Giorgis,20.0
+Saris Abo,Irtu Bota,10.34
+Saris Abo,Jemo,10.075
+Saris Abo,Kirkos,21.0
+Saris Abo,Legahar,17.42
+Saris Abo,Megenagna,12.81
+Saris Abo,Repi,12.835
+Saris Abo,Saris,1.99
+Saris Abo,Saris Abo,2.63
+Saris Abo,Yeka,25.0
+Yeka,Arabsa,11.31
+Yeka,Cabana,28.0
+Yeka,Giorgis,23.0
+Yeka,Kirkos,16.04
+Yeka,Legahar,20.0
+Yeka,Megenagna,11.59
+Yeka,Saris,17.51
+Yeka,Yeka,1.875
