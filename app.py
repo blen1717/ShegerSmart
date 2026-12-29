@@ -124,7 +124,13 @@ div.stButton > button:hover {
 
 @st.cache_resource
 def load_model():
-    return joblib.load(MODEL_PATH)
+    print("STEP 1: Starting model loading", flush=True)
+
+    model = joblib.load(MODEL_PATH)
+
+    print("STEP 2: Model loaded successfully", flush=True)
+
+    return model
 
 
 # =====================================================
