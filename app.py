@@ -20,10 +20,9 @@ st.set_page_config(
 
 BASE_DIR = Path(__file__).resolve().parent
 
-MODEL_PATH = BASE_DIR / "transportation_rf_500_trees_compressed.pkl"
-LOCATIONS_PATH = BASE_DIR / "location_mapping.csv"
-ROUTES_PATH = BASE_DIR / "route_mileage.csv"
-
+MODEL_PATH = BASE_DIR / "models" / "transportation_rf_500_trees_compressed.pkl"
+LOCATIONS_PATH = BASE_DIR / "data" / "location_mapping.csv"
+ROUTES_PATH = BASE_DIR / "data" / "route_mileage.csv"
 
 # =====================================================
 # CUSTOM DESIGN
